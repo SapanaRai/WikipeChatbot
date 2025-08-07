@@ -1,0 +1,62 @@
+[
+  {
+    "type": "programming",
+    "setup": "Why don't React developers like nature?",
+    "punchline": "They prefer the virtual DOM.",
+    "id": 411
+  },
+  {
+    "type": "programming",
+    "setup": "Why dot net developers don't wear glasses?",
+    "punchline": "Because they see sharp.",
+    "id": 376
+  },
+  {
+    "type": "programming",
+    "setup": "Why did the developer go broke?",
+    "punchline": "They kept spending all their cache.",
+    "id": 438
+  },
+  {
+    "type": "programming",
+    "setup": "Why did the programmer quit their job?",
+    "punchline": "They didn't get arrays.",
+    "id": 437
+  },
+  {
+    "type": "programming",
+    "setup": "Why was the font always tired?",
+    "punchline": "It was always bold.",
+    "id": 443
+  },
+  {
+    "type": "programming",
+    "setup": "A DHCP packet walks into a bar and asks for a beer.",
+    "punchline": "Bartender says, \"here, but I’ll need that back in an hour!\"",
+    "id": 368
+  },
+  {
+    "type": "programming",
+    "setup": "If you put a million monkeys at a million keyboards, one of them will eventually write a Java program",
+    "punchline": "the rest of them will write Perl",
+    "id": 25
+  },
+  {
+    "type": "programming",
+    "setup": "Why do C# and Java developers keep breaking their keyboards?",
+    "punchline": "Because they use a strongly typed language.",
+    "id": 73
+  },
+  {
+    "type": "programming",
+    "setup": "What's the best thing about a Boolean?",
+    "punchline": "Even if you're wrong, you're only off by a bit.",
+    "id": 15
+  },
+  {
+    "type": "programming",
+    "setup": "I was gonna tell you a joke about UDP...",
+    "punchline": "...but you might not get it.",
+    "id": 71
+  }
+]

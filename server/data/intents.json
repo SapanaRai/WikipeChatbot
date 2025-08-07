@@ -1,0 +1,14 @@
+{
+    "intents": [
+      {
+        "tag": "define",
+        "patterns": ["what is", "define", "give meaning of", "meaning of"],
+        "responses": ["Fetching definition..."]
+      },
+      {
+        "tag": "greeting",
+        "patterns": ["hi", "hello", "hey"],
+        "responses": ["Hello! How can I help?"]
+      }
+    ]
+  }
